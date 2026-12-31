@@ -1,6 +1,6 @@
 # 期末專案｜用機器學習預測臺指選擇權報酬與波動狀態
 
-National Tsing Hua University · Prof. Han · 張哲維 ? 111071049
+National Tsing Hua University  張哲維 
 
 [HackMD](https://hackmd.io/vnANyzm-RRe_6iO-UX7JRg) ? [Appendix](Final_Project/Appendix/) ? [Reproduction](Final_Project/REPRODUCE.md)
 
