@@ -2,7 +2,7 @@
 
 National Tsing Hua University  張哲維 
 
-[HackMD](https://hackmd.io/vnANyzm-RRe_6iO-UX7JRg) ? [Appendix](Final_Project/Appendix/) ? [Reproduction](Final_Project/REPRODUCE.md)
+[HackMD](https://hackmd.io/vnANyzm-RRe_6iO-UX7JRg)  [Appendix](Final_Project/Appendix/)  [Reproduction](Final_Project/REPRODUCE.md)
 
 ## Motivation & Problem Statement
 **Machine Learning-Based TXO Option Strategy Using Option Return Prediction and Volatility Regime Forecasting**
