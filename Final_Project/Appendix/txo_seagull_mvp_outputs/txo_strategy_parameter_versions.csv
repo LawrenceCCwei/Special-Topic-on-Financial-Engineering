@@ -1,0 +1,7 @@
+strategy_version,ensemble_method,skew_threshold,p_good_threshold,p_vol_threshold,uses_optuna_weights,note
+A_Baseline_Seagull_Strict,none_rule_based,1.25,NaN,NaN,false,Stricter rule-based benchmark.
+B_ML_Return_Filter_Simple_Loose,simple_average_nen,1.0,0.55,NaN,false,Looser return ML filter.
+C_ML_Return_Filter_Plus_Vol_Filter_Simple_Loose,simple_average_nen,1.0,0.55,0.7,false,Looser return ML filter plus looser volatility filter.
+B_ML_Return_Filter_Optuna_Loose,optuna_weighted_nen,1.0,0.55,NaN,true,"Optuna still optimizes ensemble weights only, not model hyperparameters."
+C_ML_Return_Filter_Plus_Vol_Filter_Optuna_Loose,optuna_weighted_nen,1.0,0.55,0.7,true,Optuna weighted probabilities with looser strategy thresholds.
+D_Dynamic_Size_By_Simple_Vol_Model_Loose,simple_average_nen_dynamic_sizing,1.0,0.55,NaN,false,Uses p_vol_simple for leg sizing; requires non-null p_vol_simple.

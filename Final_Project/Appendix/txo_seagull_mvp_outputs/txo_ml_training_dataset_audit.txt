@@ -1,0 +1,17 @@
+TXO Seagull ML Training Dataset Audit
+
+return model:
+  target=y_good_trade
+  rows=4272
+  date_range=2002-01-22 to 2023-12-22
+  positive_count=2826, negative_count=1446, positive_rate=0.6615
+  walk_forward_windows=12, test_years=2012 to 2023
+  available_features=35, missing_features=none
+
+volatility model:
+  target=y_future_vol_above_iv
+  rows=4247
+  date_range=2002-01-22 to 2023-12-01
+  positive_count=1243, negative_count=3004, positive_rate=0.2927
+  walk_forward_windows=12, test_years=2012 to 2023
+  available_features=18, missing_features=none

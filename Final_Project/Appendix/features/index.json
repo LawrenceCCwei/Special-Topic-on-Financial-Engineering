@@ -1,0 +1,10 @@
+{
+  "7e7131acabfe6cf35b17172aaabab3bea86d19fd66659c5cfb39c61638372e03": [
+    "txo_hparam_backtest_outputs/txo_option_only_features.csv",
+    "txo_option_only_nen_polars_check/txo_option_only_features.csv",
+    "txo_seagull_mvp_outputs/txo_option_only_features.csv"
+  ],
+  "ba1039499927502d5d97ebc8c526169f5d2c9b079b52df8781c6249dd6a87013": [
+    "txo_option_only_nen_check/txo_option_only_features.csv"
+  ]
+}

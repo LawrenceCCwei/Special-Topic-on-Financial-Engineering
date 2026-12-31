@@ -1,0 +1,28 @@
+TXO time-series split summary
+Input file: txo_options (2).csv
+Split rule: first 80% of unique trading dates for training, final 20% for validation. No shuffling.
+
+Total rows: 29745
+Total unique trading dates: 5407
+
+Train file: txo_options_train_timeseries_80.csv
+Train rows: 23132
+Train unique trading dates: 4325
+Train date range: 2001-12-24 to 2019-07-23
+
+Validation file: txo_options_valid_timeseries_20.csv
+Validation rows: 6613
+Validation unique trading dates: 1082
+Validation date range: 2019-07-24 to 2023-12-29
+
+Date cutoff:
+Last train date: 2019-07-23
+First validation date: 2019-07-24
+
+Ratios by unique trading dates:
+Train: 0.7999
+Validation: 0.2001
+
+Ratios by rows:
+Train: 0.7777
+Validation: 0.2223

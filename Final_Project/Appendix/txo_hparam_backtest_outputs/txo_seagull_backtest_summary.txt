@@ -1,0 +1,14 @@
+TXO Moderate-OTM Risk-Defined Bullish Seagull Backtest Summary
+
+Capital assumption: initial_capital=1,000,000; risk_per_trade=3.00%
+Each trade risks risk_per_trade * start-of-day equity; equity compounds after each trading day.
+Thresholds: baseline_skew=1.25; ml_skew=1.00; ml_good=0.55; ml_vol=0.70
+
+Final strategy comparison:
+strategy_version, Sharpe, MaxDD, WinRate, Trades, EndingEquity, AverageReturn, MedianReturn
+A_Baseline_Seagull_Strict: Sharpe=4.4814, MaxDD=-1.7218%, WinRate=0.7883, Trades=411, EndingEquity=1,310,107, AverageReturn=0.022012, MedianReturn=0.009082
+B_ML_Return_Filter_Simple_Loose: Sharpe=4.4389, MaxDD=-1.4331%, WinRate=0.8337, Trades=469, EndingEquity=1,327,283, AverageReturn=0.020213, MedianReturn=0.009774
+C_ML_Return_Filter_Plus_Vol_Filter_Simple_Loose: Sharpe=4.0515, MaxDD=-1.4331%, WinRate=0.8219, Trades=320, EndingEquity=1,192,276, AverageReturn=0.018407, MedianReturn=0.011531
+B_ML_Return_Filter_Optuna_Loose: Sharpe=4.5629, MaxDD=-1.4331%, WinRate=0.8344, Trades=471, EndingEquity=1,340,819, AverageReturn=0.020847, MedianReturn=0.009774
+C_ML_Return_Filter_Plus_Vol_Filter_Optuna_Loose: Sharpe=3.8667, MaxDD=-1.4331%, WinRate=0.8142, Trades=323, EndingEquity=1,178,163, AverageReturn=0.017002, MedianReturn=0.010751
+D_Dynamic_Size_By_Simple_Vol_Model_Loose: Sharpe=3.3883, MaxDD=-1.4331%, WinRate=0.7603, Trades=463, EndingEquity=1,203,892, AverageReturn=0.013425, MedianReturn=0.007049
