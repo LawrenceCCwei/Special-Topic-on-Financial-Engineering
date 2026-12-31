@@ -740,7 +740,6 @@ We do not have to solve a complicate problem to deliver a great outcome. It is a
 There's one piece of word that I still think about daily from my former colleague during my last internship, it is about how you should treat a trading strategy.
 > You should not be developing a new strategy too often since alpha nowadays decay very quickly. But you can always improve your old strategy since you don't have to build from ground up. On the other hand, you have to allocate the same amount of capital no matter you're making 10 or 15 basis points per trade, so you might as well make it more proitable.
 
-There's a lot of times in our life that we make everything so messed up and complicated, but once we slowed down and take a rest is the moment that we see how far we've go. 
 
-**The shortest cut was the detour; the detour was our shortest cut.**
+
 
