@@ -1,8 +1,8 @@
-﻿# 期末專案｜用機器學習預測臺指選擇權報酬與波動狀態
+# 期末專案｜用機器學習預測臺指選擇權報酬與波動狀態
 
 National Tsing Hua University · 張哲維
 
-[完整報告（HackMD）](https://hackmd.io/vnANyzm-RRe_6iO-UX7JRg) · [程式與資料](Final_Project/Appendix/) · [重現步驟](Final_Project/REPRODUCE.md)
+[期末簡報（PPTX，10 分鐘版）](Final_Project/TXO_Presentation.pptx) · [完整報告（HackMD）](https://hackmd.io/vnANyzm-RRe_6iO-UX7JRg) · [程式與資料](Final_Project/Appendix/) · [重現步驟](Final_Project/REPRODUCE.md)
 
 臺指選擇權（TXO）的價外賣權隱含波動率偏高時，能否用機器學習挑出更好的進場時機？本研究發現，**單用報酬模型篩選交易的回測表現最佳**。再用波動率模型排除高風險時段，交易次數減少，風險調整後的報酬也跟著下降。
 
